@@ -1,0 +1,14 @@
+{
+  "name": "vue-frontend",
+  "version": "1.0.0",
+  "description": "Vue frontend for testing",
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "build": "vue-cli-service build"
+  },
+  "dependencies": {
+    "vue": "^3.3.0",
+    "vue-router": "^4.2.0",
+    "vuex": "^4.1.0"
+  }
+}
